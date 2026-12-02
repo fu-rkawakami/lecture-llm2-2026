@@ -1,0 +1,30 @@
+# Model weights & large binary artifacts (hosted on Hugging Face)
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+*.parquet
+
+# Datasets, private questions, submissions & run artifacts
+questions.json
+submission.json
+*.jsonl
+run*/
+retrieval_cache/
+lora_check/
+rerank_check/
+encoder_check/
+answer_eval/
+eval_sets/
+synth/
+
+# Python / Jupyter / macOS clutter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.tmp
