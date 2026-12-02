@@ -1,1 +1,1 @@
-# ecture-llm2-2026
+# lecture-llm2-2026
